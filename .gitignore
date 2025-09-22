@@ -1,0 +1,11 @@
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
+
+# Application Data
+data/*
+!data/.gitkeep
