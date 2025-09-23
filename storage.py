@@ -19,7 +19,7 @@ class Storage:
             pass
         return []
 
-    def save_favors(self, city):
+    def save_fav(self, city):
         city = (city or "").strip()
         if not city or city in self.read_favors():
             return False
